@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>模型设置 · EDA 小老师</title><link rel="icon" href="/icon.png"><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body><header><div class="brand"><img src="/icon.png" width="36" height="36" alt="">EDA 小老师</div><button id="exit" type="button">退出应用</button></header>
+<main><h1>模型设置</h1><div class="layout"><section><h2>服务连接</h2><form id="form"><fieldset id="fields" disabled>
+<label for="protocol">接口协议</label><select id="protocol"><option>OpenAI 兼容 · Chat Completions</option></select>
+<label for="url">服务根地址 <small>Base URL</small></label><input id="url" type="url" required placeholder="https://example.com/v1" spellcheck="false" autocomplete="off">
+<label for="model">模型 ID</label><input id="model" required placeholder="服务商提供的模型标识" spellcheck="false" autocomplete="off">
+<label for="mode">API Key</label><select id="mode"><option value="replace">输入新密钥</option><option value="keep" disabled>沿用已保存密钥 ••••••••</option><option value="none">免密连接</option></select>
+<input id="key" type="password" aria-label="新 API Key" required autocomplete="off" placeholder="输入 API Key">
+<div class="actions"><button type="submit" id="test" class="primary">测试连接</button><button type="submit" id="save">保存设置</button></div></fieldset></form>
+<p id="status" role="status"></p></section>
+<section class="result"><h2>连接测试</h2><dl><dt>请求地址</dt><dd id="dest">等待填写</dd><dt>发送内容</dt><dd>你好，请用一句中文问候我。</dd></dl>
+<h3>模型回复</h3><p id="reply" aria-live="polite">尚未测试</p><div id="meta"></div></section></div></main></body></html>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>启动 EDA 小老师</AssemblyName>
+    <RootNamespace>EdaTeacher</RootNamespace>
+    <ApplicationIcon>../assets/eda-teacher.ico</ApplicationIcon>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>0.1.0-stage1</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ui/*" LogicalName="ui/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../assets/eda-teacher.png" LogicalName="ui/icon.png" />
+  </ItemGroup>
+</Project>

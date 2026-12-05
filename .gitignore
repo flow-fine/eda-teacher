@@ -21,3 +21,5 @@ __pycache__/
 .venv/
 build/
 dist/
+app/bin/
+app/obj/
