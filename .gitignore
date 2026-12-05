@@ -1,0 +1,23 @@
+# Local engineering data and generated evidence
+evidence/
+private/
+logs/
+*.log
+*.eprj3
+*.esch2
+*.epcb2
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+settings.local.json
+
+# Python build and runtime output
+__pycache__/
+.venv/
+build/
+dist/
